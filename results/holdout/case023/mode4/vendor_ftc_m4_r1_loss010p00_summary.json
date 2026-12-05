@@ -1,0 +1,90 @@
+{
+  "simulationCompleted": true,
+  "controllerVariant": "v13 transferred MoE",
+  "mode": 4,
+  "trackingCriteriaPass": true,
+  "handoverSeconds": 8,
+  "actualSeconds": 26,
+  "massEstimate": 1.3234929021370778,
+  "thrustPerRpmSquared": 1.5183197447908063E-7,
+  "initialTarget": [
+    -1.98454911013809,
+    -2.00039786148683,
+    0.9
+  ],
+  "finalTarget": [
+    -1.5045491101380901,
+    -2.00039786148683,
+    1.15
+  ],
+  "finalPosition": [
+    -1.5085661529424887,
+    -1.9757759609666483,
+    1.1286021387533043
+  ],
+  "tailPositionRMSE": 0.027971623345619881,
+  "trackingRMSE": 0.070256513354153213,
+  "maxAbsTiltPost": 0.11910210942401582,
+  "minZPost": 0.59724040444068438,
+  "finalSpeed": 0.049899220050168433,
+  "finiteOutputs": true,
+  "samples": 25653,
+  "capTimeFraction": 0,
+  "meanActualThrust": 12.973024217249732,
+  "rotor": 1,
+  "faultTime": 19.740000000000002,
+  "nominalThrustEquivalentLoss": 0.1,
+  "speedCommandMultiplier": 0.94868329805051377,
+  "maxPreCommandDelta": 0,
+  "maxPostCommandDelta": 0,
+  "injectionPass": true,
+  "medianMeasuredToRequestedThrustRatio": 0.86865724689275381,
+  "postFaultRMSE": 0.057005805404351378,
+  "minZAfterFault": 1.030234227413928,
+  "estimatedEtaTail": [
+    0.85958840841346318,
+    1,
+    1,
+    0.96175351508611051
+  ],
+  "etaTailMAE": 0.019664519125106583,
+  "gainMin": [
+    0.65915578603744507,
+    0.60653066635131836,
+    0.56498140096664429,
+    0.59349328279495239,
+    0.53526860475540161,
+    0.55292379856109619
+  ],
+  "gainMax": [
+    1.6193437576293945,
+    1,
+    1.2537357807159424,
+    1.3145054578781128,
+    1,
+    1.0106469392776489
+  ],
+  "gainChanged": true,
+  "nominalVerticalReserve_N": 19.340328729879019,
+  "nominalHoverFeasibleByCollective": true,
+  "strictPass": true,
+  "requestedThrustCap_N": 8.28815233329327,
+  "maxMeasuredPropellerPower_W": 66.207921838681116,
+  "measuredPropellerPowerWithinRated": true,
+  "maxRequestedRPM": 5923.63601274548,
+  "payloadKg": 0.05,
+  "policyScale": 1,
+  "gainSet": 102,
+  "referenceDelta": [
+    0.48,
+    0,
+    0.25
+  ],
+  "warmupMassEstimate": 1.3234929021370778,
+  "levelHoverReserve_N": 18.511513496549693,
+  "yawHoldReserve_N": 16.85388302989104,
+  "yawRelaxed": false,
+  "maxAbsYawPost": 0.052013925712784022,
+  "controlledLandingCriteriaPass": false,
+  "estimatorTailTolerancePass": true
+}

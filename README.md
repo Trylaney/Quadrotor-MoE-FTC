@@ -1,0 +1,3 @@
+# Project 235 v1.3 — simulation product
+
+Run `main` from this folder in MATLAB R2025b. The UI opens actual holdout trajectories; live repeat requires the separately obtained official Quadcopter-Drone-Model-Simscape v25.2.1.7 project and its Simscape dependencies. No Python is required for playback or MATLAB inference. This is not a standalone executable or real-flight controller. See `TECHNICAL_REPORT.md` for actual results and limitations. The complete run directory, with original variable-step logs and training checkpoints, is retained separately. Do not rerun training merely to view the product.

@@ -1,0 +1,90 @@
+{
+  "simulationCompleted": true,
+  "controllerVariant": "v13 frozen legacy MoE comparator",
+  "mode": 5,
+  "trackingCriteriaPass": false,
+  "handoverSeconds": 8,
+  "actualSeconds": 26,
+  "massEstimate": 1.3234929021370778,
+  "thrustPerRpmSquared": 1.5183197447908063E-7,
+  "initialTarget": [
+    -1.98454911013809,
+    -2.00039786148683,
+    0.9
+  ],
+  "finalTarget": [
+    -1.5045491101380901,
+    -2.00039786148683,
+    1.15
+  ],
+  "finalPosition": [
+    -1.6296068572982458,
+    -1.9895224580314819,
+    1.9139371841748611
+  ],
+  "tailPositionRMSE": 0.73806481745628116,
+  "trackingRMSE": 0.66584086340514836,
+  "maxAbsTiltPost": 0.43007508757284579,
+  "minZPost": 0.59724040444068438,
+  "finalSpeed": 0.24179364957755833,
+  "finiteOutputs": true,
+  "samples": 31143,
+  "capTimeFraction": 0.75004886266699522,
+  "meanActualThrust": 13.28097762903381,
+  "rotor": 1,
+  "faultTime": 19.740000000000002,
+  "nominalThrustEquivalentLoss": 0.1,
+  "speedCommandMultiplier": 0.94868329805051377,
+  "maxPreCommandDelta": 0,
+  "maxPostCommandDelta": 0,
+  "injectionPass": true,
+  "medianMeasuredToRequestedThrustRatio": 0.47709388278980636,
+  "postFaultRMSE": 0.66929932888209631,
+  "minZAfterFault": 1.5532521135378057,
+  "estimatedEtaTail": [
+    0.53360659606766858,
+    0.55319815869697542,
+    0.5664986882222679,
+    0.53644766881096162
+  ],
+  "etaTailMAE": 0.42756222205053163,
+  "gainMin": [
+    0.70692873001098633,
+    0.98394179344177246,
+    0.92928212881088257,
+    0.70358407497406006,
+    0.70527136325836182,
+    0.84480088949203491
+  ],
+  "gainMax": [
+    1.430456280708313,
+    1.4327501058578491,
+    1.4146988391876221,
+    1.3582020998001099,
+    1.4326162338256836,
+    1.431025505065918
+  ],
+  "gainChanged": true,
+  "nominalVerticalReserve_N": 19.340328729879019,
+  "nominalHoverFeasibleByCollective": true,
+  "strictPass": false,
+  "requestedThrustCap_N": 8.28815233329327,
+  "maxMeasuredPropellerPower_W": 89.121411304449651,
+  "measuredPropellerPowerWithinRated": true,
+  "maxRequestedRPM": 7388.3462884428845,
+  "payloadKg": 0.05,
+  "policyScale": 1,
+  "gainSet": 102,
+  "referenceDelta": [
+    0.48,
+    0,
+    0.25
+  ],
+  "warmupMassEstimate": 1.3234929021370778,
+  "levelHoverReserve_N": 18.511513496549693,
+  "yawHoldReserve_N": 16.85388302989104,
+  "yawRelaxed": true,
+  "maxAbsYawPost": 8.1541065205974075,
+  "controlledLandingCriteriaPass": false,
+  "estimatorTailTolerancePass": false
+}

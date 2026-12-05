@@ -1,0 +1,111 @@
+{
+  "spec": {
+    "version": "v13-r1",
+    "seed": 2351300,
+    "envs": 32768,
+    "waves": 25,
+    "capacity": 1000000,
+    "ratio": 512,
+    "batch": 1024,
+    "device": "cuda",
+    "cal_sha": "dd02c9bb8ab343fa26146c7fc241b6cb178997d5f3128bbb7f1ce6884bb4a1c1",
+    "old_sha": "bfb0bc265fd503de9037429422f5c7d83552c6e4399c178106e2ed2acdab2f9a",
+    "base": {
+      "positionKp": [
+        1.3200000000000003,
+        1.3200000000000003,
+        1.6
+      ],
+      "positionKi": [
+        0.06,
+        0.06,
+        0.25
+      ],
+      "positionKd": [
+        1.9635000000000005,
+        1.9635000000000005,
+        1.9800000000000002
+      ],
+      "attitudeKp": [
+        0.7897500000000002,
+        0.7897500000000002,
+        0.28
+      ],
+      "attitudeKi": [
+        0.04,
+        0.04,
+        0.01
+      ],
+      "attitudeKd": [
+        0.20159999999999997,
+        0.20159999999999997,
+        0.061600000000000016
+      ],
+      "tiltLimit": 0.3,
+      "gainSet": 102
+    }
+  },
+  "scheduled": 147456000,
+  "valid": 140255195,
+  "updates": 273935,
+  "selected_wave": 21,
+  "actor_sha": "15edb94633c815b086fb2416731cadf5c7545d0828b3e9ae7d1cd1ec777eeab9",
+  "validation": {
+    "rank": [
+      0,
+      81,
+      81,
+      6.302009582519531,
+      15.0
+    ],
+    "cases": 216,
+    "tracking": 135,
+    "landing": 0,
+    "failure": 75,
+    "mean_fault_penalty": 6.302009582519531,
+    "by_loss": [
+      {
+        "loss": 0.0,
+        "cases": 36,
+        "tracking": 36,
+        "landing": 0,
+        "bad": 0
+      },
+      {
+        "loss": 0.10000000149011612,
+        "cases": 36,
+        "tracking": 36,
+        "landing": 0,
+        "bad": 0
+      },
+      {
+        "loss": 0.25,
+        "cases": 36,
+        "tracking": 33,
+        "landing": 0,
+        "bad": 1
+      },
+      {
+        "loss": 0.5,
+        "cases": 36,
+        "tracking": 22,
+        "landing": 0,
+        "bad": 13
+      },
+      {
+        "loss": 0.75,
+        "cases": 36,
+        "tracking": 8,
+        "landing": 0,
+        "bad": 25
+      },
+      {
+        "loss": 1.0,
+        "cases": 36,
+        "tracking": 0,
+        "landing": 0,
+        "bad": 36
+      }
+    ]
+  }
+}

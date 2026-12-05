@@ -1,0 +1,7 @@
+live_runs/
+runs/diagnostics/v13_final/
+dist/
+__pycache__/
+*.asv
+slprj/
+*.slxc

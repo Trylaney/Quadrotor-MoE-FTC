@@ -1,0 +1,48 @@
+{
+  "learned_mode": 2,
+  "deployed_mode": 2,
+  "holdout_modes": [
+    1,
+    4,
+    5,
+    2
+  ],
+  "development_scores": [
+    [
+      0,
+      0,
+      4,
+      4,
+      20.435138138345579
+    ],
+    [
+      0,
+      0,
+      3,
+      3,
+      8.8345578023420543
+    ],
+    [
+      0,
+      1,
+      4,
+      4,
+      12.599822749158038
+    ],
+    [
+      0,
+      0,
+      4,
+      4,
+      11.909386493195479
+    ],
+    [
+      0,
+      1,
+      4,
+      4,
+      18.124639392783777
+    ]
+  ],
+  "selection_rule": "development only: invalid, healthy failures, fault mission failures, fault tracking failures, capped fault error"
+}

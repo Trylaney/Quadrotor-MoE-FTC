@@ -1,0 +1,1627 @@
+[
+  {
+    "wave": 1,
+    "scheduled": 5898240,
+    "valid": 5488554,
+    "updates": 10719,
+    "validation": {
+      "rank": [
+        0,
+        139,
+        139,
+        11.107730865478516,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 77,
+      "landing": 0,
+      "failure": 133,
+      "mean_fault_penalty": 11.107730865478516,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 5,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 33
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 1
+  },
+  {
+    "wave": 2,
+    "scheduled": 11796480,
+    "valid": 10249962,
+    "updates": 20019,
+    "validation": {
+      "rank": [
+        0,
+        128,
+        128,
+        8.224342346191406,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 88,
+      "landing": 0,
+      "failure": 98,
+      "mean_fault_penalty": 8.224342346191406,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 10,
+          "landing": 0,
+          "bad": 9
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 6,
+          "landing": 0,
+          "bad": 22
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 31
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 2
+  },
+  {
+    "wave": 3,
+    "scheduled": 17694720,
+    "valid": 15338745,
+    "updates": 29958,
+    "validation": {
+      "rank": [
+        0,
+        144,
+        144,
+        7.979152202606201,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 72,
+      "landing": 0,
+      "failure": 94,
+      "mean_fault_penalty": 7.979152202606201,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 22
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 2
+  },
+  {
+    "wave": 4,
+    "scheduled": 23592960,
+    "valid": 20496966,
+    "updates": 40033,
+    "validation": {
+      "rank": [
+        0,
+        128,
+        128,
+        7.664111137390137,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 88,
+      "landing": 0,
+      "failure": 91,
+      "mean_fault_penalty": 7.664111137390137,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 10,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 6,
+          "landing": 0,
+          "bad": 17
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 4
+  },
+  {
+    "wave": 5,
+    "scheduled": 29491200,
+    "valid": 25849548,
+    "updates": 50487,
+    "validation": {
+      "rank": [
+        0,
+        127,
+        127,
+        7.5020060539245605,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 89,
+      "landing": 0,
+      "failure": 89,
+      "mean_fault_penalty": 7.5020060539245605,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 35,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 15,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 3,
+          "landing": 0,
+          "bad": 16
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 34
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 5
+  },
+  {
+    "wave": 6,
+    "scheduled": 35389440,
+    "valid": 31179735,
+    "updates": 60897,
+    "validation": {
+      "rank": [
+        0,
+        107,
+        107,
+        7.723695278167725,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 109,
+      "landing": 0,
+      "failure": 92,
+      "mean_fault_penalty": 7.723695278167725,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 32,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 29,
+          "landing": 0,
+          "bad": 6
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 10,
+          "landing": 0,
+          "bad": 15
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 2,
+          "landing": 0,
+          "bad": 32
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 7,
+    "scheduled": 41287680,
+    "valid": 36472450,
+    "updates": 71235,
+    "validation": {
+      "rank": [
+        0,
+        122,
+        122,
+        7.0027899742126465,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 94,
+      "landing": 0,
+      "failure": 83,
+      "mean_fault_penalty": 7.0027899742126465,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 18,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 4,
+          "landing": 0,
+          "bad": 13
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 32
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 8,
+    "scheduled": 47185920,
+    "valid": 41965721,
+    "updates": 81964,
+    "validation": {
+      "rank": [
+        0,
+        120,
+        120,
+        7.252284049987793,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 96,
+      "landing": 0,
+      "failure": 86,
+      "mean_fault_penalty": 7.252284049987793,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 35,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 21,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 3,
+          "landing": 0,
+          "bad": 13
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 35
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 9,
+    "scheduled": 53084160,
+    "valid": 47414505,
+    "updates": 92606,
+    "validation": {
+      "rank": [
+        0,
+        119,
+        119,
+        7.409743309020996,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 97,
+      "landing": 0,
+      "failure": 88,
+      "mean_fault_penalty": 7.409743309020996,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 35,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 23,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 2,
+          "landing": 0,
+          "bad": 15
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 33
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 10,
+    "scheduled": 58982400,
+    "valid": 52155493,
+    "updates": 101866,
+    "validation": {
+      "rank": [
+        0,
+        127,
+        127,
+        7.662870407104492,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 89,
+      "landing": 0,
+      "failure": 91,
+      "mean_fault_penalty": 7.662870407104492,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 34,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 15,
+          "landing": 0,
+          "bad": 7
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 4,
+          "landing": 0,
+          "bad": 17
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 11,
+    "scheduled": 64880640,
+    "valid": 56865809,
+    "updates": 111066,
+    "validation": {
+      "rank": [
+        0,
+        129,
+        129,
+        8.315679550170898,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 87,
+      "landing": 0,
+      "failure": 99,
+      "mean_fault_penalty": 8.315679550170898,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 34,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 14,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 2,
+          "landing": 0,
+          "bad": 17
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 32
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 12,
+    "scheduled": 70778880,
+    "valid": 61613253,
+    "updates": 120338,
+    "validation": {
+      "rank": [
+        0,
+        132,
+        132,
+        6.857456684112549,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 84,
+      "landing": 0,
+      "failure": 81,
+      "mean_fault_penalty": 6.857456684112549,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 35,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 12,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 31
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 13,
+    "scheduled": 76677120,
+    "valid": 66378255,
+    "updates": 129645,
+    "validation": {
+      "rank": [
+        0,
+        131,
+        131,
+        6.933877944946289,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 85,
+      "landing": 0,
+      "failure": 82,
+      "mean_fault_penalty": 6.933877944946289,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 12,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 31
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 14,
+    "scheduled": 82575360,
+    "valid": 71073222,
+    "updates": 138814,
+    "validation": {
+      "rank": [
+        0,
+        130,
+        130,
+        6.449111461639404,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 86,
+      "landing": 0,
+      "failure": 76,
+      "mean_fault_penalty": 6.449111461639404,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 12,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 2,
+          "landing": 0,
+          "bad": 10
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 15,
+    "scheduled": 88473600,
+    "valid": 75794391,
+    "updates": 148035,
+    "validation": {
+      "rank": [
+        0,
+        131,
+        131,
+        7.430700778961182,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 85,
+      "landing": 0,
+      "failure": 88,
+      "mean_fault_penalty": 7.430700778961182,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 33,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 14,
+          "landing": 0,
+          "bad": 5
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 2,
+          "landing": 0,
+          "bad": 14
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 30
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 16,
+    "scheduled": 94371840,
+    "valid": 80542454,
+    "updates": 157309,
+    "validation": {
+      "rank": [
+        0,
+        136,
+        136,
+        6.621519565582275,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 80,
+      "landing": 0,
+      "failure": 78,
+      "mean_fault_penalty": 6.621519565582275,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 8,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 11
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 17,
+    "scheduled": 100270080,
+    "valid": 85273901,
+    "updates": 166550,
+    "validation": {
+      "rank": [
+        0,
+        134,
+        134,
+        6.614135265350342,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 82,
+      "landing": 0,
+      "failure": 78,
+      "mean_fault_penalty": 6.614135265350342,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 10,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 18,
+    "scheduled": 106168320,
+    "valid": 90015880,
+    "updates": 175812,
+    "validation": {
+      "rank": [
+        0,
+        137,
+        137,
+        7.110169887542725,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 79,
+      "landing": 0,
+      "failure": 84,
+      "mean_fault_penalty": 7.110169887542725,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 34,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 9,
+          "landing": 0,
+          "bad": 8
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 11
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 27
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 19,
+    "scheduled": 112066560,
+    "valid": 94751367,
+    "updates": 185061,
+    "validation": {
+      "rank": [
+        0,
+        138,
+        138,
+        6.780117988586426,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 78,
+      "landing": 0,
+      "failure": 80,
+      "mean_fault_penalty": 6.780117988586426,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 34,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 8,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 10
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 20,
+    "scheduled": 117964800,
+    "valid": 99512258,
+    "updates": 194359,
+    "validation": {
+      "rank": [
+        0,
+        136,
+        136,
+        7.026771545410156,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 80,
+      "landing": 0,
+      "failure": 83,
+      "mean_fault_penalty": 7.026771545410156,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 34,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 10,
+          "landing": 0,
+          "bad": 6
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 11
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 21,
+    "scheduled": 123863040,
+    "valid": 104226085,
+    "updates": 203566,
+    "validation": {
+      "rank": [
+        0,
+        120,
+        120,
+        6.520481586456299,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 96,
+      "landing": 0,
+      "failure": 77,
+      "mean_fault_penalty": 6.520481586456299,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 33,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 27,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 10
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 22,
+    "scheduled": 129761280,
+    "valid": 108937232,
+    "updates": 212768,
+    "validation": {
+      "rank": [
+        0,
+        137,
+        137,
+        6.533331871032715,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 79,
+      "landing": 0,
+      "failure": 77,
+      "mean_fault_penalty": 6.533331871032715,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 7,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 29
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 23,
+    "scheduled": 135659520,
+    "valid": 113659091,
+    "updates": 221990,
+    "validation": {
+      "rank": [
+        0,
+        137,
+        137,
+        6.299758434295654,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 79,
+      "landing": 0,
+      "failure": 74,
+      "mean_fault_penalty": 6.299758434295654,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 7,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 10
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 24,
+    "scheduled": 141557760,
+    "valid": 118366187,
+    "updates": 231183,
+    "validation": {
+      "rank": [
+        0,
+        137,
+        137,
+        6.625276565551758,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 79,
+      "landing": 0,
+      "failure": 78,
+      "mean_fault_penalty": 6.625276565551758,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 7,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 14
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  },
+  {
+    "wave": 25,
+    "scheduled": 147456000,
+    "valid": 123072392,
+    "updates": 240375,
+    "validation": {
+      "rank": [
+        0,
+        136,
+        136,
+        6.289237976074219,
+        15.0
+      ],
+      "cases": 216,
+      "tracking": 80,
+      "landing": 0,
+      "failure": 74,
+      "mean_fault_penalty": 6.289237976074219,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 36,
+          "tracking": 36,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 36,
+          "tracking": 8,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 10
+        },
+        {
+          "loss": 0.75,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 28
+        },
+        {
+          "loss": 1.0,
+          "cases": 36,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 36
+        }
+      ]
+    },
+    "best_wave": 6
+  }
+]

@@ -1,0 +1,546 @@
+{
+  "mix": {
+    "low": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "high": [
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "rho": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "candidates": [
+    {
+      "mix": {
+        "low": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "high": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rho": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          95,
+          95,
+          7.2977986335754395,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 121,
+        "landing": 0,
+        "failure": 87,
+        "mean_fault_penalty": 7.2977986335754395,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 33,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 15,
+            "landing": 0,
+            "bad": 16
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 1,
+            "landing": 0,
+            "bad": 34
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "mix": {
+        "low": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "high": [
+          0.85,
+          0.85,
+          0.85,
+          0.85,
+          0.85,
+          0.85
+        ],
+        "rho": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          90,
+          90,
+          7.298877716064453,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 126,
+        "landing": 0,
+        "failure": 87,
+        "mean_fault_penalty": 7.298877716064453,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 33,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 19,
+            "landing": 0,
+            "bad": 16
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 2,
+            "landing": 0,
+            "bad": 34
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "mix": {
+        "low": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "high": [
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ],
+        "rho": [
+          1.0,
+          1.0,
+          1.0,
+          0.65,
+          0.65,
+          0.65
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          100,
+          100,
+          6.497983932495117,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 116,
+        "landing": 0,
+        "failure": 77,
+        "mean_fault_penalty": 6.497983932495117,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 35,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 33,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 11,
+            "landing": 0,
+            "bad": 9
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 1,
+            "landing": 0,
+            "bad": 31
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "mix": {
+        "low": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "high": [
+          0.85,
+          0.85,
+          0.85,
+          0.85,
+          0.85,
+          0.85
+        ],
+        "rho": [
+          0.65,
+          0.65,
+          0.65,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          94,
+          94,
+          7.705567836761475,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 122,
+        "landing": 0,
+        "failure": 92,
+        "mean_fault_penalty": 7.705567836761475,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 33,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 16,
+            "landing": 0,
+            "bad": 20
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 1,
+            "landing": 0,
+            "bad": 35
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "mix": {
+        "low": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "high": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "rho": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          108,
+          108,
+          7.8919453620910645,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 108,
+        "landing": 0,
+        "failure": 94,
+        "mean_fault_penalty": 7.8919453620910645,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 34,
+            "landing": 0,
+            "bad": 2
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 26,
+            "landing": 0,
+            "bad": 3
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 12,
+            "landing": 0,
+            "bad": 17
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "mix": {
+        "low": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "high": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "rho": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "validation": {
+        "rank": [
+          0,
+          84,
+          84,
+          6.085908889770508,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 132,
+        "landing": 0,
+        "failure": 72,
+        "mean_fault_penalty": 6.085908889770508,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 35,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 35,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 21,
+            "landing": 0,
+            "bad": 7
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 5,
+            "landing": 0,
+            "bad": 28
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 35
+          }
+        ]
+      }
+    }
+  ]
+}

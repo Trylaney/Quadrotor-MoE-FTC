@@ -1,0 +1,2 @@
+mass,kf,ky,motorPower,motorTau,motorTorque,fmax,payloadKg,faultTime,policyScale,estimatorQ,tiltLimit,gainSet
+2.27533953970182,1.51831974479081e-07,0.0236940298507465,160,0.02,0.8,8.28815233329327,1,19,1,2e-05,0.15,1

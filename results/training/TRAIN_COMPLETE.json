@@ -1,0 +1,531 @@
+{
+  "spec": {
+    "version": "v13-r1",
+    "smoke": false,
+    "device": "cuda",
+    "cal_sha": "dd02c9bb8ab343fa26146c7fc241b6cb178997d5f3128bbb7f1ce6884bb4a1c1",
+    "code_sha": "774a8d5295cde78360dc1c9163b0753eefa5894fbbeefbff72c0b8aebdd0bb43c58eb092aac94f3a548642ec7082c09e901be30aff2e70fe06260a888067437a",
+    "budget": 294912000
+  },
+  "base": {
+    "positionKp": [
+      1.3200000000000003,
+      1.3200000000000003,
+      1.6
+    ],
+    "positionKi": [
+      0.06,
+      0.06,
+      0.25
+    ],
+    "positionKd": [
+      1.9635000000000005,
+      1.9635000000000005,
+      1.9800000000000002
+    ],
+    "attitudeKp": [
+      0.7897500000000002,
+      0.7897500000000002,
+      0.28
+    ],
+    "attitudeKi": [
+      0.04,
+      0.04,
+      0.01
+    ],
+    "attitudeKd": [
+      0.20159999999999997,
+      0.20159999999999997,
+      0.061600000000000016
+    ],
+    "tiltLimit": 0.3,
+    "gainSet": 102
+  },
+  "mix": {
+    "low": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "high": [
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "rho": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "experts": [
+    {
+      "spec": {
+        "version": "v13-r1",
+        "seed": 2351300,
+        "envs": 32768,
+        "waves": 25,
+        "capacity": 1000000,
+        "ratio": 512,
+        "batch": 1024,
+        "device": "cuda",
+        "cal_sha": "dd02c9bb8ab343fa26146c7fc241b6cb178997d5f3128bbb7f1ce6884bb4a1c1",
+        "old_sha": "bfb0bc265fd503de9037429422f5c7d83552c6e4399c178106e2ed2acdab2f9a",
+        "base": {
+          "positionKp": [
+            1.3200000000000003,
+            1.3200000000000003,
+            1.6
+          ],
+          "positionKi": [
+            0.06,
+            0.06,
+            0.25
+          ],
+          "positionKd": [
+            1.9635000000000005,
+            1.9635000000000005,
+            1.9800000000000002
+          ],
+          "attitudeKp": [
+            0.7897500000000002,
+            0.7897500000000002,
+            0.28
+          ],
+          "attitudeKi": [
+            0.04,
+            0.04,
+            0.01
+          ],
+          "attitudeKd": [
+            0.20159999999999997,
+            0.20159999999999997,
+            0.061600000000000016
+          ],
+          "tiltLimit": 0.3,
+          "gainSet": 102
+        }
+      },
+      "scheduled": 147456000,
+      "valid": 140255195,
+      "updates": 273935,
+      "selected_wave": 21,
+      "actor_sha": "15edb94633c815b086fb2416731cadf5c7545d0828b3e9ae7d1cd1ec777eeab9",
+      "validation": {
+        "rank": [
+          0,
+          81,
+          81,
+          6.302009582519531,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 135,
+        "landing": 0,
+        "failure": 75,
+        "mean_fault_penalty": 6.302009582519531,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 33,
+            "landing": 0,
+            "bad": 1
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 22,
+            "landing": 0,
+            "bad": 13
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 8,
+            "landing": 0,
+            "bad": 25
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    },
+    {
+      "spec": {
+        "version": "v13-r1",
+        "seed": 2351301,
+        "envs": 32768,
+        "waves": 25,
+        "capacity": 1000000,
+        "ratio": 512,
+        "batch": 1024,
+        "device": "cuda",
+        "cal_sha": "dd02c9bb8ab343fa26146c7fc241b6cb178997d5f3128bbb7f1ce6884bb4a1c1",
+        "old_sha": "94780b0cbd52c8ff37b8c7aa89188c1db8617f4348821b26713b2f6a1930f035",
+        "base": {
+          "positionKp": [
+            1.3200000000000003,
+            1.3200000000000003,
+            1.6
+          ],
+          "positionKi": [
+            0.06,
+            0.06,
+            0.25
+          ],
+          "positionKd": [
+            1.9635000000000005,
+            1.9635000000000005,
+            1.9800000000000002
+          ],
+          "attitudeKp": [
+            0.7897500000000002,
+            0.7897500000000002,
+            0.28
+          ],
+          "attitudeKi": [
+            0.04,
+            0.04,
+            0.01
+          ],
+          "attitudeKd": [
+            0.20159999999999997,
+            0.20159999999999997,
+            0.061600000000000016
+          ],
+          "tiltLimit": 0.3,
+          "gainSet": 102
+        }
+      },
+      "scheduled": 147456000,
+      "valid": 123072392,
+      "updates": 240375,
+      "selected_wave": 6,
+      "actor_sha": "413db87136dad227e7a195fba4db6bc54ad7bb7e913ce4f5042278e1b26c2809",
+      "validation": {
+        "rank": [
+          0,
+          107,
+          107,
+          7.723695278167725,
+          15.0
+        ],
+        "cases": 216,
+        "tracking": 109,
+        "landing": 0,
+        "failure": 92,
+        "mean_fault_penalty": 7.723695278167725,
+        "by_loss": [
+          {
+            "loss": 0.0,
+            "cases": 36,
+            "tracking": 36,
+            "landing": 0,
+            "bad": 0
+          },
+          {
+            "loss": 0.10000000149011612,
+            "cases": 36,
+            "tracking": 32,
+            "landing": 0,
+            "bad": 3
+          },
+          {
+            "loss": 0.25,
+            "cases": 36,
+            "tracking": 29,
+            "landing": 0,
+            "bad": 6
+          },
+          {
+            "loss": 0.5,
+            "cases": 36,
+            "tracking": 10,
+            "landing": 0,
+            "bad": 15
+          },
+          {
+            "loss": 0.75,
+            "cases": 36,
+            "tracking": 2,
+            "landing": 0,
+            "bad": 32
+          },
+          {
+            "loss": 1.0,
+            "cases": 36,
+            "tracking": 0,
+            "landing": 0,
+            "bad": 36
+          }
+        ]
+      }
+    }
+  ],
+  "holdout": {
+    "fixed": {
+      "rank": [
+        0,
+        108,
+        108,
+        4.603348255157471,
+        15.0
+      ],
+      "cases": 288,
+      "tracking": 180,
+      "landing": 0,
+      "failure": 71,
+      "mean_fault_penalty": 4.603348255157471,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 48,
+          "tracking": 48,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 48,
+          "tracking": 46,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 48,
+          "tracking": 45,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.5,
+          "cases": 48,
+          "tracking": 33,
+          "landing": 0,
+          "bad": 5
+        },
+        {
+          "loss": 0.75,
+          "cases": 48,
+          "tracking": 8,
+          "landing": 0,
+          "bad": 23
+        },
+        {
+          "loss": 1.0,
+          "cases": 48,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 43
+        }
+      ]
+    },
+    "expert0": {
+      "rank": [
+        0,
+        117,
+        117,
+        6.550292015075684,
+        15.0
+      ],
+      "cases": 288,
+      "tracking": 171,
+      "landing": 0,
+      "failure": 104,
+      "mean_fault_penalty": 6.550292015075684,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 48,
+          "tracking": 48,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 48,
+          "tracking": 48,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.25,
+          "cases": 48,
+          "tracking": 43,
+          "landing": 0,
+          "bad": 1
+        },
+        {
+          "loss": 0.5,
+          "cases": 48,
+          "tracking": 28,
+          "landing": 0,
+          "bad": 17
+        },
+        {
+          "loss": 0.75,
+          "cases": 48,
+          "tracking": 4,
+          "landing": 0,
+          "bad": 38
+        },
+        {
+          "loss": 1.0,
+          "cases": 48,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 48
+        }
+      ]
+    },
+    "expert1": {
+      "rank": [
+        0,
+        148,
+        148,
+        7.560308933258057,
+        15.0
+      ],
+      "cases": 288,
+      "tracking": 140,
+      "landing": 0,
+      "failure": 120,
+      "mean_fault_penalty": 7.560308933258057,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 48,
+          "tracking": 48,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 48,
+          "tracking": 43,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 48,
+          "tracking": 33,
+          "landing": 0,
+          "bad": 9
+        },
+        {
+          "loss": 0.5,
+          "cases": 48,
+          "tracking": 15,
+          "landing": 0,
+          "bad": 20
+        },
+        {
+          "loss": 0.75,
+          "cases": 48,
+          "tracking": 1,
+          "landing": 0,
+          "bad": 41
+        },
+        {
+          "loss": 1.0,
+          "cases": 48,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 48
+        }
+      ]
+    },
+    "fusion": {
+      "rank": [
+        0,
+        118,
+        118,
+        6.268825054168701,
+        15.0
+      ],
+      "cases": 288,
+      "tracking": 170,
+      "landing": 0,
+      "failure": 99,
+      "mean_fault_penalty": 6.268825054168701,
+      "by_loss": [
+        {
+          "loss": 0.0,
+          "cases": 48,
+          "tracking": 48,
+          "landing": 0,
+          "bad": 0
+        },
+        {
+          "loss": 0.10000000149011612,
+          "cases": 48,
+          "tracking": 46,
+          "landing": 0,
+          "bad": 2
+        },
+        {
+          "loss": 0.25,
+          "cases": 48,
+          "tracking": 44,
+          "landing": 0,
+          "bad": 3
+        },
+        {
+          "loss": 0.5,
+          "cases": 48,
+          "tracking": 26,
+          "landing": 0,
+          "bad": 12
+        },
+        {
+          "loss": 0.75,
+          "cases": 48,
+          "tracking": 6,
+          "landing": 0,
+          "bad": 35
+        },
+        {
+          "loss": 1.0,
+          "cases": 48,
+          "tracking": 0,
+          "landing": 0,
+          "bad": 47
+        }
+      ]
+    }
+  },
+  "scheduled": 294912000,
+  "valid": 263327587,
+  "updates": 514310
+}

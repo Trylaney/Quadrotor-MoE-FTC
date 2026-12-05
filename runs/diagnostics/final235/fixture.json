@@ -1,0 +1,16 @@
+{
+  "version": "final235-fixture1",
+  "n": 832,
+  "steps": 480,
+  "sub": 4,
+  "trace_features": 29,
+  "weight_features": 18,
+  "winner": "combined4_01560",
+  "profile": "full",
+  "synthetic": false,
+  "device": "cuda",
+  "original_batch_policies": 8,
+  "flag_disagreements": 0,
+  "max_common_pass_rmse_delta": 0.0,
+  "replay_matches": true
+}

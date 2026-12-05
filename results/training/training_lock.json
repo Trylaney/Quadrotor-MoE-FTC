@@ -1,0 +1,8 @@
+{
+  "version": "v13-r1",
+  "smoke": false,
+  "device": "cuda",
+  "cal_sha": "dd02c9bb8ab343fa26146c7fc241b6cb178997d5f3128bbb7f1ce6884bb4a1c1",
+  "code_sha": "774a8d5295cde78360dc1c9163b0753eefa5894fbbeefbff72c0b8aebdd0bb43c58eb092aac94f3a548642ec7082c09e901be30aff2e70fe06260a888067437a",
+  "budget": 294912000
+}
