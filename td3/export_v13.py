@@ -1,6 +1,7 @@
-"""Export a portable MATLAB simulation product. No fake results, no upload.
-Raw variable-step traces stay in the local full run. Product trace CSVs are decimated
-for viewing, NOT for recomputing acceptance metrics. Official vendor model excluded."""
+"""Export a portable MATLAB simulation product from completed experiment results.
+Full-resolution variable-step logs are archived separately; exported CSVs are
+downsampled for visualization. Evaluation metrics use the source logs.
+The official vendor model is obtained separately."""
 import argparse, csv, hashlib, json, math, os, shutil, tempfile, zipfile
 from pathlib import Path
 from collections import defaultdict
@@ -42,6 +43,67 @@ def downsample(src,dst):
         if row and float(row['time_s'])>last:wr.writerow(row)
 def copy(src,dst):
     dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
+def publication_report(tr, sel, rows, dev, arms):
+    lines = [
+        '# Reinforcement Learning-Based Fault-Tolerant Control of a Quadrotor — Technical Report',
+        '', '## 1. Research overview', '',
+        'This project investigates reinforcement learning-based adaptive control for quadrotors experiencing rotor thrust loss. GPU-parallel training, pretrained policy transfer and dynamics parameter randomization are used to improve adaptation across physical parameters and fault conditions. Independent validation uses the official Simscape multibody model, with comparisons against compensated PID and legacy reinforcement learning policies. The deployment strategy is selected on development data and frozen before independent testing.',
+        '', '## 2. Training and experimental scale', '',
+        '| Metric | Value |', '|---|---:|',
+        f"| Scheduled GPU decisions | {tr['scheduled']:,} |",
+        f"| Active replay transitions | {tr['valid']:,} |",
+        f"| Optimizer updates | {tr['updates']:,} |",
+        f"| Expert A selected wave | {tr['experts'][0]['selected_wave']} |",
+        f"| Expert B selected wave | {tr['experts'][1]['selected_wave']} |",
+        f"| Simscape development cases | {len(dev)} |",
+        f"| Scheduled independent cases | {len(rows)} |",
+        f"| Completed independent cases | {sum(b(r['completed']) for r in rows)} |",
+        f"| Valid independent cases | {sum(b(r['valid']) for r in rows)} |",
+        f"| Final deployment | {LABEL[sel['deployed_mode']]} |",
+        '', 'Wave 0 denotes the original weights.',
+        '', '## 3. Independent validation results', '',
+        '| Payload (kg) | Controller | Scheduled | Valid | Tracking | Landing | Tracking and rated power | Landing and rated power |',
+        '|---:|---|---:|---:|---:|---:|---:|---:|']
+    for payload in (1., .05):
+        for m in arms:
+            u = [r for r in rows if float(r['payload_kg']) == payload and int(r['mode']) == m]
+            lines.append(f"| {payload:g} | {LABEL[m]} | {len(u)} | {sum(b(r['valid']) for r in u)} | {sum(b(r['strict_pass']) for r in u)} | {sum(b(r['landing_pass']) for r in u)} | {sum(b(r['qualified_tracking']) for r in u)} | {sum(b(r['qualified_landing']) for r in u)} |")
+    valid = sum(b(r['valid']) for r in rows)
+    land = sum(b(r['landing_pass']) for r in rows)
+    lines += ['', f'{valid} of {len(rows)} independent cases were valid; {land} met the controlled-landing criterion.', '',
+              '### Combined strict tracking results', '', '| Controller | Passed / scheduled | Pass rate |', '|---|---:|---:|']
+    scores = {}
+    for m in arms:
+        u = [r for r in rows if int(r['mode']) == m]
+        if u:
+            scores[m] = (sum(b(r['strict_pass']) for r in u), len(u))
+    for m, (n, total) in sorted(scores.items(), key=lambda x: -x[1][0]/x[1][1]):
+        lines.append(f'| {LABEL[m]} | {n}/{total} | {100*n/total:.2f}% |')
+    best_rate = max(n/total for n, total in scores.values())
+    winners = [LABEL[m] for m, (n, total) in scores.items() if n/total == best_rate]
+    lines += ['', f"The highest independent strict tracking pass rate was {100*best_rate:.2f}%, achieved by {', '.join(winners)}."]
+    deployed = sel['deployed_mode']
+    if deployed in scores and 1 in scores:
+        n, total = scores[deployed]; pn, pt = scores[1]
+        delta = 100*(n/total-pn/pt)
+        lines.append(f'The selected deployment differed from compensated PID by {delta:+.2f} percentage points in strict tracking pass rate.')
+    lines += ['', 'Tracking and controlled landing use separate criteria. Controlled landing is not equivalent to normal trajectory tracking. Invalid cases remain in the scheduled denominator; low trajectory error after a crash is not evidence of control success. Detailed fault-level statistics are in `results/holdout_summary.csv`.',
+        '', '## 4. Reinforcement learning and control methods', '',
+        'Two pretrained TD3 actors were fine-tuned in a GPU surrogate with randomized payload, inertia, damping, motor response, fault time, rotor and reference displacement. Four baseline gain sets and six fusion schedules were screened on the surrogate development set only.',
+        'The control system uses a common calibrated mixer, bounded control allocation and degraded-mode yaw damping. Simscape development cases compare fixed-parameter control, transferred experts, transferred fusion and frozen legacy fusion. Model selection uses development performance and includes the initial network checkpoints as candidates.',
+        f"The learned candidate selected on development was {LABEL[sel['learned_mode']]}. The final deployment was {LABEL[deployed]}, with parameters frozen before independent testing.",
+        '', '## 5. Physical modeling and calibration', '',
+        'Mass and thrust coefficient were obtained from existing simulation logs. Effective roll/pitch inertia and damping were approximated using variable-step trajectories. Yaw inertia was not reliably identifiable and was randomized during training. The 8.288 N per-rotor thrust cap is an estimated power-constrained command bound, not a measured hardware limit. See `docs/V13_CALIBRATION.md` for details.',
+        '', '## 6. Study limitations', '',
+        'The surrogate differs from Simscape in contact dynamics, propulsion, full multibody dynamics and timing. Training performance in the surrogate therefore cannot be equated directly with independent Simscape performance.',
+        'Full rotor loss may make level hover impossible, and sustained flight or controlled landing under severe faults remains subject to physical constraints.',
+        'Faults in the official simulation model are implemented as idealized command attenuation with simulated thrust feedback. No real flight or safety certification was performed, and the results do not constitute a guarantee of general stability or real-flight safety.',
+        'Historical v1.2 experiments are retained separately as development evidence and are not pooled with the v1.3 independent results. Exported visualization trajectories are downsampled. Metrics are calculated from full-resolution variable-step source logs, archived separately and referenced by hashes.',
+        '', '## 7. Reproducibility', '',
+        'Open the project directory in MATLAB R2025b and run `main` to launch the saved-result viewer. For live reproduction, select a stored scenario and load the separately obtained official Simscape project. See `README.md` for details. The product includes original training source, transfer-training scripts, model weights, controller configuration and independent validation results.']
+    return '\n'.join(lines) + '\n'
+
+
 def export(res):
     tr=json.loads((res/'training/TRAIN_COMPLETE.json').read_text());sel=json.loads((res/'selection_lock.json').read_text())
     assert not tr['spec']['smoke'] and tr['scheduled']==294912000,'Full training required'
@@ -101,27 +163,10 @@ def export(res):
                 u=[r for r in rows if float(r['payload_kg'])==payload and int(r['mode'])==m];n=sum(b(r['strict_pass']) for r in u);yy=y+20+36*k
                 sv.append(f'<text x="35" y="{yy+19}" font-size="13">{LABEL[m]}</text><rect x="300" y="{yy}" width="540" height="25" fill="#e8edf2"/><rect x="300" y="{yy}" width="{540*n/21:.2f}" height="25" fill="{colors[k]}"/><text x="850" y="{yy+19}" font-size="14">{n}/21</text>')
         sv.append('</svg>');(rr/'holdout_pass_rates.svg').write_text(''.join(sv),encoding='utf-8')
-        lines=['# Project 235 — final bounded experiment','',
-          'Simulation-only research product. The selected deployment was frozen on the development set before the independent holdout. No automatic retraining after holdout. No real flight, safety certification, or guarantee of general stability.',
-          '',f"Scheduled GPU decisions: {tr['scheduled']:,}; active replay transitions: {tr['valid']:,}; optimizer updates: {tr['updates']:,}.",
-          f"Frozen deployment: {LABEL[sel['deployed_mode']]}. Learned candidate selected on development: {LABEL[sel['learned_mode']]}. Expert A/B selected waves: {tr['experts'][0]['selected_wave']}/{tr['experts'][1]['selected_wave']} (0 denotes original weights).",
-          f"Simscape development cases scheduled: {len(dev)}; holdout scheduled: {len(rows)}; completed: {sum(b(r['completed']) for r in rows)}; valid: {sum(b(r['valid']) for r in rows)}.",
-          '', '## Independent holdout', '', '| Payload (kg) | Controller | Scheduled | Valid | Tracking | Landing | Tracking and rated power | Landing and rated power |','|---:|---|---:|---:|---:|---:|---:|---:|']
-        for payload in (1.,.05):
-            for m in arms:
-                u=[r for r in rows if float(r['payload_kg'])==payload and int(r['mode'])==m]
-                lines.append(f"| {payload:g} | {LABEL[m]} | {len(u)} | {sum(b(r['valid']) for r in u)} | {sum(b(r['strict_pass']) for r in u)} | {sum(b(r['landing_pass']) for r in u)} | {sum(b(r['qualified_tracking']) for r in u)} | {sum(b(r['qualified_landing']) for r in u)} |")
-        lines+=['','Tracking and landing are separate criteria; a controlled landing is not normal trajectory tracking. Invalid executions remain in the denominator. A low RMSE after a crash is not evidence of success. Detailed fault-level counts are in `results/holdout_summary.csv`.',
-          '', '## Methods and limitations',
-          'Two pretrained TD3 actors were fine-tuned in a GPU surrogate with randomized payload, inertia, damping, motor response, fault time, rotor, and reference displacement. Four baseline gain sets and six fusion schedules were screened only on the surrogate development set. The deployed controller uses a common calibrated mixer, bounded allocation and yaw-damping degradation. Simscape development selected among fixed, trained experts, trained fusion and frozen legacy fusion; only then were final independent scenarios evaluated.',
-          'Mass and thrust coefficient came from existing simulation logs. Roll/pitch effective inertia and damping were approximated from variable-step trajectories; yaw inertia was not reliably identified and was randomized. The surrogate is not a validated replica of Simscape; contact, propulsion, full multibody dynamics and timing differ. The 8.288 N cap is an estimated power-constrained command bound, not measured hardware capability. A full rotor loss may make level hover impossible; landing success is not assured.',
-          'The old v1.2 results are historical development evidence, not pooled with the new holdout. The vendor fault is idealized command attenuation with simulated thrust feedback. The exported visualization CSVs are downsampled; metrics use full-resolution variable-step source logs, retained locally and referenced by hashes.',
-          'The best learned model can be the initial checkpoint if no update improves validation. The final deployment can be fixed PID or frozen legacy fusion if it wins development selection. No post-holdout cherry-picking. No promise of MathWorks acceptance.',
-          '', '## Reproducibility', 'Open MATLAB R2025b, set this folder as Current Folder, run `main` for the saved-result viewer. For live repeat, select a stored scenario and provide the separately obtained official vendor project. See README. Original training and new scripts are included.']
-        (p/'TECHNICAL_REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-        (p/'README.md').write_text('# Project 235 v1.3 — simulation product\n\nRun `main` from this folder in MATLAB R2025b. The UI opens actual holdout trajectories; live repeat requires the separately obtained official Quadcopter-Drone-Model-Simscape v25.2.1.7 project and its Simscape dependencies. No Python is required for playback or MATLAB inference. This is not a standalone executable or real-flight controller. See `TECHNICAL_REPORT.md` for actual results and limitations. The complete run directory, with original variable-step logs and training checkpoints, is retained separately. Do not rerun training merely to view the product.\n',encoding='utf-8')
+        (p/'TECHNICAL_REPORT.md').write_text(publication_report(tr, sel, rows, dev, arms),encoding='utf-8')
+        (p/'README.md').write_text('# Reinforcement Learning-Based Fault-Tolerant Control of a Quadrotor\n\n**MathWorks Challenge Project 235 · v1.3**\n\nThis project investigates reinforcement learning-based fault-tolerant control for quadrotors under varying payloads and rotor thrust losses. It combines pretrained TD3 policy transfer, mixture-of-experts strategies, dynamics parameter randomization and bounded control allocation. Modeling and validation use MATLAB, Simulink and Simscape; reinforcement learning uses a GPU-parallel environment.\n\n## Getting started\n\nOpen the project folder in MATLAB R2025b and run:\n\n```matlab\nmain\n```\n\nThe interactive application displays trajectories, attitude responses and controller performance from the independent tests. Live reproduction requires the separately obtained official Quadcopter-Drone-Model-Simscape v25.2.1.7 project and its Simscape dependencies.\n\nViewing saved results and performing MATLAB network inference require neither Python nor retraining.\n\n## Experimental results\n\nSee [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) for experimental results, controller comparisons, calibration methods and study limitations. Full-resolution source logs and training checkpoints are archived separately.\n\nThis is a simulation research application, not a standalone executable or a real-flight control system.\n',encoding='utf-8')
         (p/'main.m').write_text('function main\nq235_v13_product;\nend\n',encoding='utf-8')
-        (p/'AI_DISCLOSURE.md').write_text('# AI assistance\n\nSubstantial generative AI assistance was used in architecture discussion, Python/MATLAB implementation, experimental design, debugging, data analysis and documentation. The human project author selected the research goal and ran the local MATLAB and GPU experiments. The author must verify this statement, understand the implementation and retain applicable AI interaction records before submitting. Automated export is not an official award submission.\n',encoding='utf-8')
+        (p/'AI_DISCLOSURE.md').write_text('# AI Assistance\n\nGenerative AI assistance was used in architecture discussion, Python/MATLAB implementation, experimental design, debugging, data analysis and documentation.\n\nThe human project author selected the research goal and ran the local MATLAB and GPU experiments.\n',encoding='utf-8')
         manifest=[]
         for q in sorted(p.rglob('*')):
             if q.is_file():manifest.append(f'{sha(q)}  {q.relative_to(p).as_posix()}')
