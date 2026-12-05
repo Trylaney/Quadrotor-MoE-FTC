@@ -1,13 +1,65 @@
-# v1.3 data-informed calibration
+# Data-Informed Dynamics Calibration
 
-All parameter fits use the previously completed v1.2 runs as **development evidence**; they are not v1.3 holdout data.
+All parameter fits use completed v1.2 simulations as development evidence for building the dynamics model; these data are not part of the v1.3 independent holdout.
 
-- Loaded mass 2.275340 kg; low-payload mass 1.323493 kg; nominal payloads 1 kg and 0.05 kg.
-- Estimated cap 8.288152 N; thrust/RPM² 1.518319745e-07; source motor parameter 160 W, 0.02 s.
-- Roll/pitch effective inertia fits in kg m²: loaded [0.01618493, 0.01642569]; light [0.00938436, 0.00947184].
-- Roll/pitch effective damping fitted ~0.052–0.057 N m s/rad. A robust regression fits `B[1:]*thrust ≈ J*angular_acceleration + drag*angular_rate` using the compensated PID healthy/10/25/50% logs, resampled 25 ms with 100 ms difference windows. Data below 0.35 m, large tilt and angular rates above 5 rad/s are excluded. Loaded sample count 8944, light 2064. Roll/pitch fit correlations ~0.989–0.996. Cross-axis and gyroscopic terms are not identified, so these are effective estimates, not CAD inertias.
-- Yaw inertia was not reliably identifiable with the same regression. Randomized range [0.012, 0.065] and damping range [0.025, 0.095] are engineering assumptions, not measurements.
-- Motor effective response fit from 10 ms resampled 10/25/50% compensated PID logs: actual absolute RPM next-sample change vs current command-RPM mismatch (only mismatch >10 RPM; altitude >0.35 m; tilt <0.5 rad), robust first-order regression. Loaded effective time constant 0.106140 s (21602 samples); light 0.034364 s (12576 samples). These include closed-loop motor/measurement effects, not physical motor time constants. Training randomizes these plant response estimates and retains the 0.02 s observer proxy.
-- Translation drag and wind, yaw properties, parameter ranges, initial-state variation and simple ground logic remain modeling assumptions. The resulting surrogate is not an exact replica. Simscape holdout is mandatory for validation.
+## 1. Mass and propulsion parameters
 
-All v1.2 aggregate results and 152 case summaries are retained in `runs/diagnostics/v12_evidence`. The original full-resolution RAR remains with the user; raw v1.2 logs are not duplicated into this package.
+| Parameter | Value |
+|---|---:|
+| Loaded flight mass | 2.275340 kg |
+| Light-payload flight mass | 1.323493 kg |
+| Loaded payload | 1 kg |
+| Light payload | 0.05 kg |
+| Estimated per-rotor thrust cap | 8.288152 N |
+| Thrust/RPM² coefficient | 1.518319745e-07 N/RPM² |
+| Source motor rated-power parameter | 160 W |
+| Source motor time-constant parameter | 0.02 s |
+
+## 2. Effective inertia identification
+
+| Payload condition | Roll inertia (kg·m²) | Pitch inertia (kg·m²) |
+|---|---:|---:|
+| Loaded | 0.01618493 | 0.01642569 |
+| Light payload | 0.00938436 | 0.00947184 |
+
+## 3. Effective damping identification
+
+Effective roll/pitch damping fits are approximately 0.052–0.057 N·m·s/rad. Robust regression uses compensated PID logs from healthy, 10%, 25% and 50% fault conditions, approximating the dynamics by `torque ≈ J * angular_acceleration + D * angular_rate`, where J is effective inertia and D is effective damping. The fitted torque is obtained from the corresponding rows of the control allocation matrix and the thrust signals.
+
+Data are resampled at 25 ms with 100 ms difference windows. Samples below 0.35 m altitude, at large tilt angles or above 5 rad/s angular rate are excluded.
+
+| Metric | Value |
+|---|---:|
+| Loaded samples | 8,944 |
+| Light-payload samples | 2,064 |
+| Roll/pitch fit correlations | approximately 0.989–0.996 |
+
+Cross-axis and gyroscopic effects were not independently identified; these are effective dynamics estimates, not exact CAD inertias.
+
+## 4. Yaw parameter randomization
+
+Yaw inertia could not be reliably identified with the same regression, so yaw parameters are randomized during training.
+
+| Parameter | Randomization range |
+|---|---|
+| Yaw inertia | 0.012–0.065 kg·m² |
+| Yaw damping | 0.025–0.095 N·m·s/rad |
+
+These ranges are engineering assumptions, not measurements.
+
+## 5. Effective motor response
+
+A robust first-order regression estimates effective motor response using compensated PID logs from 10%, 25% and 50% fault conditions. Data are resampled at 10 ms; the next-sample change in actual absolute RPM is regressed against the current command-RPM mismatch. Samples are restricted to mismatch greater than 10 RPM, altitude above 0.35 m and tilt below 0.5 rad.
+
+| Payload condition | Effective time constant | Samples |
+|---|---:|---:|
+| Loaded | 0.106140 s | 21,602 |
+| Light payload | 0.034364 s | 12,576 |
+
+These estimates incorporate closed-loop motor and measurement dynamics and are not physical motor time constants. Training randomizes the estimated plant responses while retaining a 0.02 s observer proxy.
+
+## 6. Modeling assumptions and data sources
+
+Translational drag, wind disturbances, yaw properties, parameter ranges, initial-state variations and simplified ground contact involve engineering modeling assumptions. The surrogate is not an exact replica of the Simscape model; independent Simscape experiments are used to evaluate the transferred policies.
+
+Historical v1.2 aggregate results in the exported product are available in `results/historical_v12`. Full-resolution original logs and development-stage case records are archived separately and are not duplicated in the product.
