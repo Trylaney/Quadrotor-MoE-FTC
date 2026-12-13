@@ -1,0 +1,22 @@
+{
+  "originalSelectedMode": 4,
+  "correctedDevelopmentSensitivityMode": 4,
+  "selectionUnchangedUnderSensitivity": true,
+  "holdoutRows": 336,
+  "validRows": 336,
+  "powerPassRows": 336,
+  "completeLossRows": 64,
+  "legacyLandingCount": 1,
+  "correctedLandingCount": 0,
+  "strictProxyFullLossPass": 0,
+  "agentFileBytes": [
+    6.95371368E+8,
+    2.96000193E+8,
+    9.17471145E+8
+  ],
+  "auditScope": "full loss and all legacy positives; unreviewed negatives are not promoted",
+  "originalHoldoutSHA256": "be3062d6055c32eece8143f96c8442dade127cc007763c6158032f53beeb83e3",
+  "originalDevelopmentSHA256": "83ecd4bda73ffcb3dd66b4347e7e714198645b4a0ab58bed8c31d3b20b45f8b2",
+  "auditSHA256": "3f466cc2c3fbc154bccc730de4d202a0a7853bb53e2de9c113f74a68bbd1f82c",
+  "note": "Retrospective audit, not a new holdout, physical contact check, or new policy selection. Corrected flag requires both legacy and strict proxy checks."
+}

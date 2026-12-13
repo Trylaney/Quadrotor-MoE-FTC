@@ -1,0 +1,9 @@
+mode,GroupCount,sum_valid,sum_tracking,sum_ratedPower,sum_qualifiedTracking,sum_qualifiedLanding
+1,42,42,10,42,10,0
+2,42,42,11,42,11,0
+3,42,42,5,42,5,0
+4,42,42,17,42,17,0
+6,42,42,2,42,2,0
+7,42,42,17,42,17,0
+8,42,42,1,42,1,0
+9,42,42,0,42,0,0

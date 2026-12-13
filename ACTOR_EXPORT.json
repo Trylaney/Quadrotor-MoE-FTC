@@ -1,0 +1,38 @@
+{
+  "profile": "full",
+  "matlab": "25.2.0.3177638 (R2025b) Update 5",
+  "records": [
+    {
+      "expert": "expertA",
+      "selectedEpisode": 500,
+      "originalAgentSHA256": "b5b50c7445b483d92d1f91f73f440a95f96748fa17bd22baa323b982271183f7",
+      "actorSHA256": "a071c03a277c806bfe2cd14530f34c8c168e5981d058eb11ca1f0d10e4411e98",
+      "actorBytes": 295762,
+      "probeCount": 177,
+      "maxExportError": 0,
+      "tolerance": 1E-7
+    },
+    {
+      "expert": "expertB",
+      "selectedEpisode": 250,
+      "originalAgentSHA256": "6fac10bef227e661612b44eef87cb4022ea957a7cf45fb6dcbab461600c44453",
+      "actorSHA256": "89b626706426a5821b0671f91c943ce1545f8179d59c753a21bd0511d559b0fb",
+      "actorBytes": 296229,
+      "probeCount": 177,
+      "maxExportError": 0,
+      "tolerance": 1E-7
+    },
+    {
+      "expert": "expertC",
+      "selectedEpisode": 750,
+      "originalAgentSHA256": "e94a5984228a6388d6152060fb7f9828c776b16d76b1a8bd1a85ea0c63d2e6b5",
+      "actorSHA256": "8317586d8b2700ff6bd81489f14d6fe64457c6576e1e408fce719ba514f3e68d",
+      "actorBytes": 295773,
+      "probeCount": 177,
+      "maxExportError": 0,
+      "tolerance": 1E-7
+    }
+  ],
+  "trainingLockSHA256": "d556dbd73825a6a19bd4a13f002e0e9a70f67aff6f315c0ba9d4e1b8779572ca",
+  "note": "Extracted CPU deterministic actors from selected original agents; serialization parity on finite probes only. Not a fresh Simscape or cross-release validation. Full agents retained locally."
+}

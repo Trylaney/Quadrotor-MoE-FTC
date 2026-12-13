@@ -1,0 +1,78 @@
+[
+  {
+    "episode": 250,
+    "actualSteps": 42619,
+    "actorProbeChange": 2,
+    "development": {
+      "cases": 72,
+      "tracking": 30,
+      "landing": 0,
+      "failure": 28,
+      "rank": [
+        0,
+        42,
+        42,
+        7.1747674291947892,
+        15
+      ],
+      "meanFaultPenalty": 7.1747674291947892
+    }
+  },
+  {
+    "episode": 500,
+    "actualSteps": 42813,
+    "actorProbeChange": 2,
+    "development": {
+      "cases": 72,
+      "tracking": 32,
+      "landing": 0,
+      "failure": 29,
+      "rank": [
+        0,
+        40,
+        40,
+        7.3279482078169,
+        15
+      ],
+      "meanFaultPenalty": 7.3279482078169
+    }
+  },
+  {
+    "episode": 750,
+    "actualSteps": 42555,
+    "actorProbeChange": 2,
+    "development": {
+      "cases": 72,
+      "tracking": 31,
+      "landing": 0,
+      "failure": 32,
+      "rank": [
+        0,
+        41,
+        41,
+        8.0497250479773346,
+        15
+      ],
+      "meanFaultPenalty": 8.0497250479773346
+    }
+  },
+  {
+    "episode": 1000,
+    "actualSteps": 38581,
+    "actorProbeChange": 2,
+    "development": {
+      "cases": 72,
+      "tracking": 27,
+      "landing": 0,
+      "failure": 43,
+      "rank": [
+        0,
+        45,
+        45,
+        10.771127413191657,
+        15
+      ],
+      "meanFaultPenalty": 10.771127413191657
+    }
+  }
+]

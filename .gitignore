@@ -1,7 +1,7 @@
+runs/
 live_runs/
-runs/diagnostics/v13_final/
-dist/
-__pycache__/
-*.asv
+baseline_v13/
+baseline_path.mat
 slprj/
 *.slxc
+*.asv

@@ -1,0 +1,16 @@
+{
+  "expert": 2,
+  "episodes": 1000,
+  "actualSteps": 134221,
+  "selectedEpisode": 250,
+  "selectedDevelopmentRank": [
+    0,
+    48,
+    48,
+    7.9060966073746446,
+    15
+  ],
+  "importParity": 1.1209449102878022E-5,
+  "agentSHA256": "6fac10bef227e661612b44eef87cb4022ea957a7cf45fb6dcbab461600c44453",
+  "device": "gpu"
+}

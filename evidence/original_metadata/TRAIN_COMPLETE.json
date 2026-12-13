@@ -1,0 +1,66 @@
+{
+  "trainingProfile": "full",
+  "records": [
+    {
+      "expert": 1,
+      "episodes": 1000,
+      "actualSteps": 166568,
+      "selectedEpisode": 500,
+      "selectedDevelopmentRank": [
+        0,
+        40,
+        40,
+        7.3279482078169,
+        15
+      ],
+      "importParity": 1.8242142301727604E-6,
+      "agentSHA256": "b5b50c7445b483d92d1f91f73f440a95f96748fa17bd22baa323b982271183f7",
+      "device": "gpu"
+    },
+    {
+      "expert": 2,
+      "episodes": 1000,
+      "actualSteps": 134221,
+      "selectedEpisode": 250,
+      "selectedDevelopmentRank": [
+        0,
+        48,
+        48,
+        7.9060966073746446,
+        15
+      ],
+      "importParity": 1.1209449102878022E-5,
+      "agentSHA256": "6fac10bef227e661612b44eef87cb4022ea957a7cf45fb6dcbab461600c44453",
+      "device": "gpu"
+    },
+    {
+      "expert": 3,
+      "episodes": 1000,
+      "actualSteps": 149102,
+      "selectedEpisode": 750,
+      "selectedDevelopmentRank": [
+        0,
+        32,
+        32,
+        7.31742131924001,
+        15
+      ],
+      "importParity": 1.8242142301727604E-6,
+      "agentSHA256": "e94a5984228a6388d6152060fb7f9828c776b16d76b1a8bd1a85ea0c63d2e6b5",
+      "device": "gpu"
+    }
+  ],
+  "developmentBankHash": "8ed99cc01acba5d1c3b79a5035e65d47116a250265f64a05b4b100c4912b35d6",
+  "holdoutBankHash": "4c93f3502a4b31cc5a7ff0a9672ee5ec5220e92fed78abbe6fcd0fea6c53c0d5",
+  "modes": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "note": "Agents chosen using development only; new holdout reported without selection."
+}

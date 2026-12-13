@@ -1,0 +1,122 @@
+[
+  {
+    "cases": 144,
+    "tracking": 92,
+    "landing": 0,
+    "failure": 37,
+    "rank": [
+      0,
+      52,
+      52,
+      4.7391194533741112,
+      15
+    ],
+    "meanFaultPenalty": 4.7391194533741112,
+    "mode": 1
+  },
+  {
+    "cases": 144,
+    "tracking": 62,
+    "landing": 0,
+    "failure": 52,
+    "rank": [
+      0,
+      82,
+      82,
+      6.6290994095128895,
+      15
+    ],
+    "meanFaultPenalty": 6.6290994095128895,
+    "mode": 2
+  },
+  {
+    "cases": 144,
+    "tracking": 51,
+    "landing": 0,
+    "failure": 62,
+    "rank": [
+      0,
+      93,
+      93,
+      7.9014610188685994,
+      15
+    ],
+    "meanFaultPenalty": 7.9014610188685994,
+    "mode": 3
+  },
+  {
+    "cases": 144,
+    "tracking": 83,
+    "landing": 0,
+    "failure": 43,
+    "rank": [
+      0,
+      61,
+      61,
+      5.4956624177804336,
+      15
+    ],
+    "meanFaultPenalty": 5.4956624177804336,
+    "mode": 4
+  },
+  {
+    "cases": 144,
+    "tracking": 68,
+    "landing": 0,
+    "failure": 50,
+    "rank": [
+      0,
+      76,
+      76,
+      6.3297160618743531,
+      15
+    ],
+    "meanFaultPenalty": 6.3297160618743531,
+    "mode": 6
+  },
+  {
+    "cases": 144,
+    "tracking": 76,
+    "landing": 0,
+    "failure": 40,
+    "rank": [
+      0,
+      68,
+      68,
+      5.1762124092348731,
+      15
+    ],
+    "meanFaultPenalty": 5.1762124092348731,
+    "mode": 7
+  },
+  {
+    "cases": 144,
+    "tracking": 84,
+    "landing": 0,
+    "failure": 39,
+    "rank": [
+      0,
+      60,
+      60,
+      5.0328600138291373,
+      15
+    ],
+    "meanFaultPenalty": 5.0328600138291373,
+    "mode": 8
+  },
+  {
+    "cases": 144,
+    "tracking": 87,
+    "landing": 0,
+    "failure": 50,
+    "rank": [
+      0,
+      57,
+      57,
+      6.3163959660342153,
+      15
+    ],
+    "meanFaultPenalty": 6.3163959660342153,
+    "mode": 9
+  }
+]

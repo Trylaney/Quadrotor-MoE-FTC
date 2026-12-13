@@ -1,0 +1,4 @@
+# Preserve exact bytes for the release SHA-256 manifest.
+* -text
+*.mat binary
+*.zip binary

@@ -1,0 +1,14 @@
+{
+  "cases": 72,
+  "tracking": 37,
+  "landing": 0,
+  "failure": 33,
+  "rank": [
+    0,
+    35,
+    35,
+    8.2921727769590738,
+    15
+  ],
+  "meanFaultPenalty": 8.2921727769590738
+}
